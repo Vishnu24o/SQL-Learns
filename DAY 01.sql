@@ -1,0 +1,10 @@
+create database day1;
+use day1;
+create table inner_day(download_sql varchar(30), run_sql varchar(50));
+select * from inner_day;
+insert into inner_day(download_sql, run_sql) values("done", "done");
+select * from inner_day;
+insert into inner_day(download_sql, run_sql) values("not done", "done");
+select * from inner_day;
+insert into inner_day(download_sql, run_sql) values("doing", "done");
+select * from inner_day;
